@@ -1,0 +1,45 @@
+/* GLOBAL DARK THEME */
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #0f2027,
+    #203a43,
+    #2c5364
+  );
+  color: #ffffff;
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* BUTTONS */
+.btn-light {
+  background: #ffffff;
+  color: #000;
+  border: none;
+}
+
+/* MICRO POLISH */
+button:hover {
+  filter: brightness(1.05);
+}
+
+a {
+  text-decoration: none;
+}
